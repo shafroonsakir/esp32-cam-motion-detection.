@@ -15,4 +15,4 @@ A real-time surveillance system that detects motion, captures images and sends e
 The sensor detects motion, the ESP32-CAM captures an image, and an alert is sent.
 
 ## Status
-Patent filed.
+Patent published.
