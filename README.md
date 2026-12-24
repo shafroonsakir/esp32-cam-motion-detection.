@@ -1,4 +1,4 @@
-# esp32-cam-motion-detection.# ESP32-CAM Motion Detection System
+An ESP32-CAM system that captures a photo every minute and sends it to Telegram over Wi-Fi.# esp32-cam-motion-detection.# ESP32-CAM Motion Detection System
 
 A real-time surveillance system that detects motion, captures images and sends email and notification alerts.
 
