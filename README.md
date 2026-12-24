@@ -1,18 +1,13 @@
-An ESP32-CAM system that captures a photo every minute and sends it to Telegram over Wi-Fi.# esp32-cam-motion-detection.# ESP32-CAM Motion Detection System
+# ESP32-CAM Surveillance System
 
-A real-time surveillance system that detects motion, captures images and sends email and notification alerts.
-
-## Features
-- Real-time motion detection
-- Instant image capture
-- Automated email and notification alerts
+An ESP32-CAM system that captures a photo every minute and sends it to Telegram over Wi-Fi.
 
 ## Components
 - ESP32-CAM
-- Motion sensor: [model]
+- Wi-Fi connection
+- Telegram bot
 
-## How it works
-The sensor detects motion, the ESP32-CAM captures an image, and an alert is sent.
-
-## Status
-Patent published..
+## How to use
+1. Add your Wi-Fi details, bot token and Telegram user ID in `esp32_cam.ino`.
+2. Upload the code to the ESP32-CAM.
+3. Power the board and check Telegram for photos.
